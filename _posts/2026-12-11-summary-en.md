@@ -5,7 +5,7 @@ date: 2026-12-11
 lang: en
 ---
 
-> Analyzed 311 items, but none met the importance threshold.
+> Analyzed 300 items, but none met the importance threshold.
 
 No significant developments today. This might indicate:
 - A quiet day in your tracked sources
